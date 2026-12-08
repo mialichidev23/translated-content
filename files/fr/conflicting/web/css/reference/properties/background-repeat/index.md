@@ -1,7 +1,8 @@
 ---
 title: Propriété CSS `background-repeat-x`
 short-title: background-repeat-x
-slug: Web/CSS/Reference/Properties/background-repeat-x
+slug: conflicting/Web/CSS/Reference/Properties/background-repeat
+original_slug: Web/CSS/Reference/Properties/background-repeat-x
 l10n:
   sourceCommit: a8b7faffbd3fdeae5c0be97793d963d8a31cd1cf
 ---

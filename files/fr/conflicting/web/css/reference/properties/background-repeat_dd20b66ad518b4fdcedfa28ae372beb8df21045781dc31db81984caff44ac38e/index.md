@@ -1,7 +1,8 @@
 ---
 title: Propriété CSS `background-repeat-y`
 short-title: background-repeat-y
-slug: Web/CSS/Reference/Properties/background-repeat-y
+slug: conflicting/Web/CSS/Reference/Properties/background-repeat_dd20b66ad518b4fdcedfa28ae372beb8df21045781dc31db81984caff44ac38e
+original_slug: Web/CSS/Reference/Properties/background-repeat-y
 l10n:
   sourceCommit: a8b7faffbd3fdeae5c0be97793d963d8a31cd1cf
 ---
